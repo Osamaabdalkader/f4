@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسريع - تفاصيل المنشور</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- شريط الرأس -->
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="back-icon">
+                <i class="fas fa-arrow-left"></i>
+            </a>
+            <h1>تفاصيل المنشور</h1>
+        </div>
+    </header>
+
+    <!-- صفحة تفاصيل المنشور -->
+    <main class="page">
+        <div class="container">
+            <div id="post-detail-content">
+                <!-- محتوى تفاصيل المنشور سيتم إضافته هنا -->
+            </div>
+            
+            <!-- زر الشراء -->
+            <div class="purchase-section">
+                <button id="buy-now-btn" class="btn btn-success">
+                    <i class="fas fa-shopping-cart"></i> اشتري الآن
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="firebase.js"></script>
+    <script type="module" src="app.js"></script>
+    <script type="module" src="posts.js"></script>
+    <script type="module">
+        import { loadPostDetail, setupBuyNowButton } from './posts.js';
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            loadPostDetail();
+            setupBuyNowButton();
+        });
+    </script>
+</body>
+</html>
